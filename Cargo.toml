@@ -1,0 +1,10 @@
+[workspace]
+resolver = "2"
+members = [
+    "dna-alignment-core",
+    "dna-alignment-wasm",
+    "dna-alignment-server",
+]
+
+[profile.release]
+opt-level = 3
